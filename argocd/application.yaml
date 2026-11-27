@@ -10,10 +10,6 @@ spec:
     repoURL: https://github.com/rupesh-jumade/end-to-end-gitops-cloud-platform-aws-eks.git
     targetRevision: main
     path: helm/gitops-platform
-    helm:
-      parameters:
-        - name: image.tag
-          value: local
 
   destination:
     server: https://kubernetes.default.svc
